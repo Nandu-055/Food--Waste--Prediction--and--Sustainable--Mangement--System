@@ -1,0 +1,1 @@
+# Food--Waste--Prediction--and--Sustainable--Mangement--System
